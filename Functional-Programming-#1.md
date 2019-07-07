@@ -61,3 +61,5 @@ return [...players,name];
 }
 
 Note : All objects in Array are pass by reference.
+
+Suppose, const players = ['rachit','shah',['abc']];  // Then i can alter the value of [abc] sub array from the copyPlayer array.
