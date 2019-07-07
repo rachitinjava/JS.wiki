@@ -10,3 +10,7 @@ Var -
 let - 
 1) Blocked Scoped
 2) It is also hoisted and if tried to be accessed without declaration it gives reference error.
+
+const - 
+1) Blocked Scoped
+2) Can't be changed the assignment
