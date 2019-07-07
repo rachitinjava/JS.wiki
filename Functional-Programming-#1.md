@@ -31,3 +31,27 @@ const players = ['rachit','shah'];
 function addPlayersImpure(name){
   players.push(name);
 }
+
+How to make it a pure function?
+
+function playerLostImpure(lives) {
+ return lives-1;
+}
+
+const copyPlayers = addPlayersImpure(name) ; // This will change players array as well. Size of both players and copyPlayers will be 3
+
+Let's make the change to make it pure fuction 👍 
+
+const copyPlayers = addPlayersImpure(players,'new candidate');
+
+function addPlayersImpure(players,name){
+ return players.concat(name);        // Concat return the new array and will not alter the existing player array.
+}
+
+or
+
+function addPlayersImpure(players,name){
+return [].concat(players,name);
+}
+
+
