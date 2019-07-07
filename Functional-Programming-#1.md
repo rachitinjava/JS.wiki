@@ -57,5 +57,5 @@ return [].concat(players,name);
 or we can use ES6 too
 
 fuction addPlayersImpure(players,name){
-return [players...,name];
+return [...players,name];
 }
