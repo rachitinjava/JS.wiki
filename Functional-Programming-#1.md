@@ -59,3 +59,5 @@ or we can use ES6 too
 fuction addPlayersImpure(players,name){
 return [...players,name];
 }
+
+Note : All objects in Array are pass by reference.
