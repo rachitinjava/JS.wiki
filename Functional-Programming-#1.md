@@ -13,4 +13,21 @@ function impureFunction() {
  return thing.id;
 }
 
+Pure Function 👍 
+function pureFunction(thing) { //This make it pure function.
+return thing.id; 
+}
 
+//Modifying resource outside is having sideeffects
+
+let lives = 3;
+
+function playerLostImpure() {
+  lives--;
+}
+
+const players = ['rachit','shah'];
+
+function addPlayersImpure(name){
+  players.push(name);
+}
