@@ -2,6 +2,9 @@ Pure and Impure Functions :
 
 A pure function does not access value outside the function.
 
+A pure function does not change values outside of itself
+Given the same inputs, a pure function returns the same output
+
 Example of impure function 
 
 const things = [
