@@ -23,3 +23,5 @@ Note : Advantage of lifecycle component is to improve the performance and allow 
 
 Unmounting ::
 1) Before react unmount the component in the DOM. We may need to perform certain actions then we can perform these in functions componentWillUnmount() . This will be called just before unmounting of the component. 
+
+If post unmounting the component, we bring that component back then again the Mounting lifecycle methods will be called. That means this component has to go thru mounting process.
