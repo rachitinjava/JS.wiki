@@ -18,3 +18,8 @@ shouldComponentUpdate(nextProps,nextState) {
 return true;
 // return nextProps.text !== this.props.text;
 }
+
+Note : Advantage of lifecycle component is to improve the performance and allow us to know when we should do what with the components.
+
+Unmounting ::
+1) Before react unmount the component in the DOM. We may need to perform certain actions then we can perform these in functions componentWillUnmount() . This will be called just before unmounting of the component. 
